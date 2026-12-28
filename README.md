@@ -6,6 +6,12 @@ I'm Dan. I build the Clear family of apps — simple, free Android apps made for
 
 That's Winston, my white standard poodle, waving hello — he's the official greeter around here.
 
+## New: our launch video
+
+![Winston, Dan's white standard poodle, sitting in a cozy living room beside a small round wooden table, pointing one front paw toward a white coffee mug on the table. The mug is filled with coffee and has a printed picture of Winston's own face on its side. Winston has a thick, curly cream-white coat, long floppy ears, a dark brown nose with light brown staining around his muzzle, and a collar with a small red heart-shaped tag, and he is looking toward the mug as if inviting you to buy a coffee.](winston-coffee-pointing.jpg)
+
+Winston is pointing the way: [watch our launch video "Play Store Soon"](https://github.com/starfly7/starfly7/releases/tag/play-store-soon-video) — Serenity introduces herself and dances while Dan's song plays, and Clear Notes and Clear Recorder are coming soon to Google Play.
+
 ## The Clear family
 
 **The Clear family, brought to you by Dan and Serenity.**
@@ -19,7 +25,7 @@ The Clear apps will always be free, and I'll keep building them either way. If y
 
 https://github.com/sponsors/starfly7
 
-![Winston, Dan's white standard poodle, sitting in a cozy living room beside a small round wooden table, pointing one front paw toward a white coffee mug on the table. The mug is filled with coffee and has a printed picture of Winston's own face on its side. Winston has a thick, curly cream-white coat, long floppy ears, a dark brown nose with light brown staining around his muzzle, and a collar with a small red heart-shaped tag, and he is looking toward the mug as if inviting you to buy a coffee.](winston-coffee-pointing.jpg)
+![Winston, Dan's white standard poodle, sitting in a cozy living room beside a small round wooden table, pointing one front paw toward a white coffee mug on the table. The mug is filled with coffee and has a printed picture of Winston's own face on its side. Winston has a thick, curly cream-white coat, long floppy ears, and a dark brown nose with light brown staining around his muzzle, and a collar with a small red heart-shaped tag, and he is looking toward the mug as if inviting you to buy a coffee.](winston-coffee-pointing.jpg)
 
 Winston is pointing at the coffee cup with his face on it — he takes the coffee fund very seriously.
 

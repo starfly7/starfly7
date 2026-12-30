@@ -28,6 +28,6 @@ If a future version of either app ever changes how it handles data, this policy 
 
 ## Contact
 
-Questions about this policy: danny.mathis@gmail.com
+Questions about this policy: star_fly@msn.com
 
 Effective date: December 30, 2026
